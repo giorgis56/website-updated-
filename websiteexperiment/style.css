@@ -1,0 +1,40 @@
+body {
+
+    background-image: url(https://media1.tenor.com/m/TV_GLJrCn2oAAAAd/uuh-cat.gif);
+
+
+    background-repeat: no-repeat;
+
+
+    background-position: center;
+
+
+    background-size: cover;
+
+
+    background-attachment: fixed;
+}
+
+
+.navbar-nav .nav-link {
+    color: #2f00ff !important;
+    font-weight: bold;
+}
+
+
+.navbar-nav .nav-link:hover {
+    color: #ff0000 !important;
+}
+
+
+.navbar-nav .nav-link.active {
+    color: #348300 !important;
+
+}
+
+
+.custom-header {
+    position: relative;
+    min-height: 200px;
+
+}
